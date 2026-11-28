@@ -1,6 +1,6 @@
 ﻿# SateCard
 
-This is a proof-of-concept prototype of a small (~3in²) adapter for the [Satellaview](https://en.wikipedia.org/wiki/Satellaview) which solders onto a [CompactFlash breakout board](https://www.proto-advantage.com/store/product_info.php?products_id=2800022) to add memory-mapped CF card storage to the Satellaview base unit.
+This is a proof-of-concept prototype of a small (~3in²) adapter for the [Satellaview](https://en.wikipedia.org/wiki/Satellaview) which solders onto a CompactFlash breakout board to add memory-mapped CF card storage to the Satellaview base unit.
 
 In addition, a small example SNES ROM and source code is included which will display some info about a CF card (vendor info, total size, MBR partition table) if one is detected.
 
