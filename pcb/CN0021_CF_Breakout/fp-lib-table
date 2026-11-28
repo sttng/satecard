@@ -1,0 +1,3 @@
+(fp_lib_table
+  (lib (name "CN0021_CF_Breakout")(type "KiCad")(uri "${KIPRJMOD}/CN0021_CF_Breakout.pretty")(options "")(descr "CN0021 footprints"))
+)
